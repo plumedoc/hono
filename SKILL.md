@@ -1,5 +1,5 @@
 ---
-name: "hono"
+name: "honojs-hono"
 description: "Use when building or modifying a web app or API with the Hono framework — defining routes and handlers, using the Context (c.req / c.json), adding middleware (CORS, JWT, logger), validating input, building a type-safe RPC client, or deploying the same code to Cloudflare Workers, Bun, Deno, Node.js, Vercel, or AWS Lambda."
 ---
 
